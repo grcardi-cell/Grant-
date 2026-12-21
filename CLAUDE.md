@@ -19,4 +19,4 @@
 - Only change what he asks you to change. Keep everything else word for word.
 
 ### Approved example
-> Chip! Grant here. sorry for the radio silence, finals and school took over lol. been seeing your posts, business is moving. i wanna show you Armada. i'd basically run your social and marketing for you. down for a quick call this week?
+> Chip! Grant here. sorry for the radio silence, finals and school took over lol. been seeing your posts, business is moving. i wanna show you Armada, it's our software and i'd use it to run your social media marketing so you can focus on the business. you free for a quick call this week?
