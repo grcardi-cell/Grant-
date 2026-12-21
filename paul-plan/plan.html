@@ -7,233 +7,104 @@
 <style>
   @page { size: Letter; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --navy:#152b49; --navy-deep:#0f2a52; --slate:#5e6e84; --ink2:#25364b;
-    --blue:#2468d8; --blue-lt:#9cc0ff; --pale:#e6effc; --pale2:#f3f7fc; --line:#dbe4f1;
-    --teal:#0ea5a0; --violet:#7c5cff;
-  }
+  :root { --navy:#152b49; --navy-deep:#0f2a52; --slate:#5e6e84; --ink2:#25364b; --blue:#2468d8; --blue-lt:#9cc0ff; --pale2:#f3f7fc; --line:#dbe4f1; }
   body { font-family:'Figtree',sans-serif; color:var(--navy); font-size:10.5pt; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-  h1,h2,h3,.g { font-family:'Schibsted Grotesk',sans-serif; letter-spacing:-.015em; }
-  .page { width:8.5in; height:11in; position:relative; overflow:hidden; page-break-after:always; padding:.6in .8in; }
-  .page:last-child { page-break-after:auto; }
+  .page { width:8.5in; height:11in; position:relative; padding:.65in .85in; }
+  .g, h1, h2, h3 { font-family:'Schibsted Grotesk',sans-serif; letter-spacing:-.015em; }
 
   .top { display:flex; justify-content:space-between; align-items:baseline; padding-bottom:12px; border-bottom:1px solid var(--line); }
   .logo { font-family:'Schibsted Grotesk',sans-serif; font-weight:700; font-size:14pt; letter-spacing:-.03em; }
   .logo span { color:var(--blue); }
   .top .r { font-size:9pt; color:var(--slate); }
-  .foot { position:absolute; left:.8in; right:.8in; bottom:.45in; display:flex; justify-content:space-between; font-size:8.5pt; color:var(--slate); }
 
-  h2 { font-size:15pt; font-weight:700; margin-top:.3in; }
-  p { line-height:1.55; }
+  .for { margin-top:.45in; font-size:9.5pt; color:var(--slate); }
+  h1 { font-size:28pt; font-weight:700; line-height:1.1; margin-top:6px; }
+  h1 span { color:var(--blue); }
 
-  /* page 1 */
-  .to { margin-top:.36in; font-size:9.5pt; color:var(--slate); }
-  h1 { font-size:30pt; font-weight:700; line-height:1.08; margin-top:8px; }
-  h1 em { font-style:normal; color:var(--blue); }
-  .letter { margin-top:.28in; max-width:5.9in; }
-  .letter p { font-size:11pt; color:var(--ink2); margin-top:10px; }
-  .sig { margin-top:14px; font-weight:600; }
-  .sig span { display:block; font-weight:400; color:var(--slate); font-size:9.5pt; }
+  .facts { display:flex; margin-top:.3in; background:var(--navy-deep); color:#fff; border-radius:12px; padding:16px 0; }
+  .facts > div { flex:1; padding:0 22px; }
+  .facts > div + div { border-left:1px solid rgba(199,213,236,.2); }
+  .facts .g { font-size:16pt; font-weight:700; white-space:nowrap; }
+  .facts p { font-size:9pt; color:#c7d5ec; margin-top:2px; }
 
-  table { width:100%; border-collapse:collapse; margin-top:12px; }
-  th { text-align:left; font-size:8.5pt; font-weight:600; color:var(--slate); padding:0 12px 8px 0; border-bottom:1.5px solid var(--navy); }
-  td { padding:8px 12px 8px 0; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.4; }
-  td:first-child { color:var(--slate); width:28%; }
-  .cmp td:nth-child(2) { color:var(--slate); width:24%; }
-  .cmp td:nth-child(3) { font-weight:600; }
-  .cmp th:nth-child(3) { color:var(--blue); }
-  .up { color:var(--blue); font-weight:700; }
+  h2 { font-size:13pt; font-weight:700; margin-top:.4in; padding-bottom:8px; border-bottom:1.5px solid var(--navy); }
 
-  .callout { margin-top:.24in; background:var(--navy-deep); color:#fff; border-radius:12px; padding:18px 22px; display:flex; gap:28px; }
-  .callout div { flex:1; }
-  .callout .g { font-size:22pt; font-weight:700; }
-  .callout .g small { font-size:10pt; font-weight:500; color:var(--blue-lt); }
-  .callout p { font-size:9pt; color:#c7d5ec; margin-top:2px; line-height:1.4; }
-  .callout .sep { flex:0 0 1px; background:rgba(199,213,236,.2); }
-
-  /* page 2 */
-  .goals { display:grid; grid-template-columns:1fr 1fr; margin-top:14px; border-top:1.5px solid var(--navy); }
-  .goal { padding:16px 22px 4px 0; }
-  .goal + .goal { padding:16px 0 4px 22px; border-left:1px solid var(--line); }
+  .goals { display:grid; grid-template-columns:1fr 1fr; }
+  .goal { padding:14px 22px 0 0; }
+  .goal + .goal { padding:14px 0 0 22px; border-left:1px solid var(--line); }
   .goal .app { font-size:9pt; font-weight:600; color:var(--slate); }
-  .goal h3 { font-size:20pt; font-weight:700; margin-top:2px; }
-  .goal.tt h3 { color:var(--blue); }
-  .goal > p { font-size:10pt; color:var(--ink2); margin-top:6px; }
-  .goal .how { font-size:8.5pt; font-weight:600; color:var(--slate); margin-top:12px; }
-  .goal ul { margin-top:3px; padding-left:16px; }
-  .goal li { font-size:10pt; line-height:1.35; color:var(--ink2); padding:1px 0; }
-  .goal li::marker { color:var(--blue); }
-  .goal .track { margin-top:10px; font-size:9pt; color:var(--slate); }
-  .goal .track b { color:var(--navy); font-weight:600; }
+  .goal h3 { font-size:18pt; font-weight:700; margin-top:2px; }
+  .goal + .goal h3 { color:var(--blue); }
+  .goal p { font-size:10pt; line-height:1.5; color:var(--ink2); margin-top:6px; }
 
-  .types td { padding:8px 12px 8px 0; }
-  .types td:first-child { color:var(--navy); font-weight:600; width:20%; }
-  .types td:nth-child(2) { color:var(--ink2); }
-  .types td:nth-child(3) { width:26%; color:var(--slate); }
-  .dot { display:inline-block; width:8px; height:8px; border-radius:2px; margin-right:7px; vertical-align:1px; }
+  .types { display:grid; grid-template-columns:repeat(3,1fr); }
+  .type { padding:14px 18px 0 0; }
+  .type + .type { padding-left:18px; border-left:1px solid var(--line); }
+  .type b { font-family:'Schibsted Grotesk',sans-serif; font-size:11pt; }
+  .type p { font-size:9.5pt; line-height:1.45; color:var(--slate); margin-top:3px; }
+  .made { font-size:9.5pt; color:var(--slate); margin-top:12px; }
 
-  .dates td { padding:8px 12px 8px 0; }
-  .dates td:first-child { color:var(--blue); font-weight:600; width:22%; }
-  .dates td:nth-child(2) b { font-weight:600; }
-  .dates td:nth-child(2) span { color:var(--ink2); }
+  table { width:100%; border-collapse:collapse; }
+  td { padding:12px 12px 12px 0; border-bottom:1px solid var(--line); vertical-align:middle; }
+  td:first-child { font-weight:600; width:30%; }
+  td:first-child span { display:block; font-weight:400; font-size:9pt; color:var(--slate); margin-top:2px; }
+  td:nth-child(2) { color:var(--ink2); line-height:1.45; }
+  td:last-child { text-align:right; font-family:'Schibsted Grotesk',sans-serif; font-size:19pt; font-weight:700; white-space:nowrap; padding-right:0; }
+  td:last-child small { font-family:'Figtree',sans-serif; font-size:9pt; font-weight:500; color:var(--slate); }
+  .note { margin-top:10px; font-size:9.5pt; color:var(--slate); }
 
-  /* page 3 */
-  .price td { vertical-align:middle; }
-  .price td:first-child { color:var(--navy); font-weight:600; width:30%; }
-  .price td:first-child span { display:block; font-weight:400; font-size:9pt; color:var(--slate); margin-top:2px; }
-  .price td:nth-child(2) { color:var(--ink2); }
-  .price td:last-child { text-align:right; font-family:'Schibsted Grotesk',sans-serif; font-size:20pt; font-weight:700; width:20%; white-space:nowrap; }
-  .note { margin-top:12px; font-size:9.5pt; color:var(--ink2); background:var(--pale2); border-left:3px solid var(--blue); padding:10px 14px; line-height:1.5; }
-
-  .who { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:12px; }
-  .who h4 { font-family:'Schibsted Grotesk',sans-serif; font-size:10.5pt; font-weight:700; padding-bottom:6px; border-bottom:1.5px solid var(--navy); }
-  .who ul { list-style:none; }
-  .who li { font-size:10pt; padding:6px 0; border-bottom:1px solid var(--line); color:var(--ink2); }
-
-  .close { margin-top:.36in; padding-top:18px; border-top:1.5px solid var(--navy); }
-  .close p { font-size:11pt; color:var(--ink2); max-width:5.9in; }
-  h2 i { font-style:normal; display:inline-block; width:22px; height:22px; line-height:22px; text-align:center; border-radius:6px; background:var(--pale); color:var(--blue); font-size:10.5pt; margin-right:10px; vertical-align:2px; }
-  .toc { margin-top:.24in; font-size:9.5pt; color:var(--ink2); background:var(--pale2); border-radius:8px; padding:10px 14px; line-height:1.7; }
-  .toc span { display:block; font-size:8.5pt; font-weight:600; color:var(--slate); }
-  .toc ol { display:grid; grid-template-columns:repeat(3,1fr); grid-auto-flow:column; grid-template-rows:repeat(2,auto); gap:2px 14px; padding-left:18px; margin-top:4px; }
-  .toc li::marker { color:var(--blue); font-weight:700; }
-  .from { font-size:10pt; color:var(--slate); margin-top:6px; }
-  .ads { margin-top:.26in; font-size:10pt; color:var(--ink2); max-width:6in; }
+  .sign { margin-top:.4in; padding-top:16px; border-top:1px solid var(--line); }
+  .sign p { font-size:10.5pt; color:var(--ink2); line-height:1.5; }
+  .sign b { display:block; margin-top:10px; font-weight:600; color:var(--navy); }
+  .sign b span { font-weight:400; color:var(--slate); font-size:9.5pt; margin-left:6px; }
 </style>
 </head>
 <body>
-
-<!-- PAGE 1 -->
 <section class="page">
-  <div class="top"><div class="logo">tide<span>merge</span></div><div class="r">December 21, 2026</div></div>
+  <div class="top"><div class="logo">tide<span>merge</span></div><div class="r">December 2026</div></div>
 
-  <div class="to">For Paul, Western Home Protection</div>
-  <h1>Going from 3 posts a week<br>to <em>2&#8209;3 posts a day</em></h1>
+  <div class="for">Western Home Protection</div>
+  <h1>Social plan: <span>Armada Daily</span></h1>
 
-  <div class="letter">
-    <p>Paul, here's what I had in mind. We keep everything that's working now. Armada still makes every post and you still don't have to film anything. The only thing that changes is how much goes out.</p>
-    <p>I'll be working on it this week. I'm on a trip to Tahoe, so it'll be live and posting every day on TikTok and Instagram starting Monday the 28th. Below is what each app is for, what we'd post, and what it costs. If you ever want something done differently, just tell me.</p>
-    <div class="sig">Grant<span>TideMerge</span></div>
+  <div class="facts">
+    <div><div class="g">2&#8209;3 a day</div><p>Up from 3 a week</p></div>
+    <div><div class="g">TikTok + IG</div><p>Every day on both</p></div>
+    <div><div class="g">Dec 28</div><p>Live and posting daily</p></div>
   </div>
 
-  <div class="toc"><span>In this plan</span><ol>
-    <li>The upgrade</li><li>Goals for each app</li><li>What we'll post</li>
-    <li>The first month</li><li>Plans and pricing</li><li>Who does what</li></ol></div>
-
-  <h2><i>1</i>The upgrade</h2>
-  <table class="cmp">
-    <tr><th></th><th>Now</th><th>Starting Dec 28</th></tr>
-    <tr><td>Plan</td><td>Armada Social</td><td>Armada Daily</td></tr>
-    <tr><td>Posts</td><td>3 a week</td><td>2&#8209;3 a day</td></tr>
-    <tr><td>Per week</td><td>3</td><td>14 to 21 <span class="up">↑</span></td></tr>
-    <tr><td>Per month</td><td>About 12</td><td>60 to 90 <span class="up">↑</span></td></tr>
-    <tr><td>Price</td><td>Your current rate</td><td>$499 a month</td></tr>
-    <tr><td>Where</td><td>TikTok and Instagram</td><td>TikTok and Instagram</td></tr>
-    <tr><td>Who makes them</td><td>Armada</td><td>Armada</td></tr>
-    <tr><td>Your part</td><td>Tell us if you want changes</td><td>Same</td></tr>
-  </table>
-
-
-  <div class="foot"><span>TideMerge · Social plan for Western Home Protection</span><span>1</span></div>
-</section>
-
-<!-- PAGE 2 -->
-<section class="page">
-  <div class="top"><div class="logo">tide<span>merge</span></div><div class="r">Goals, content and timeline</div></div>
-
-  <h2 style="margin-top:.26in"><i>2</i>Goals for each app</h2>
+  <h2>Goals</h2>
   <div class="goals">
     <div class="goal">
       <div class="app">Instagram</div>
       <h3>Look legit</h3>
-      <p>When someone hears about you and looks you up, they should land on a page that's full and active. That's what makes a business look trustworthy.</p>
-      <div class="how">How we get there</div>
-      <ul>
-        <li>Post every day so the page never looks dead</li>
-        <li>Picture slides that show what you do and answer common questions</li>
-        <li>Keep the look consistent so it feels established</li>
-      </ul>
-      <div class="track"><b>What I'll keep an eye on:</b> followers and profile visits</div>
+      <p>Lots of posts so the page looks full and established when people check you out.</p>
     </div>
-    <div class="goal tt">
+    <div class="goal">
       <div class="app">TikTok</div>
       <h3>Go viral</h3>
-      <p>This is where we go for reach. The more views and likes the videos get, the more people find you and end up in your TikTok lives.</p>
-      <div class="how">How we get there</div>
-      <ul>
-        <li>Hook people in the first couple of seconds</li>
-        <li>Jump on trending sounds while they're still trending</li>
-        <li>Funny, relatable posts that people send to friends</li>
-        <li>2&#8209;3 a day, so more videos get a shot at taking off</li>
-      </ul>
-      <div class="track"><b>What I'll keep an eye on:</b> views, likes, comments, shares, and how many people join your lives</div>
+      <p>Videos made to get as many views, likes and comments as possible, so more people end up in your lives.</p>
     </div>
   </div>
 
-  <h2><i>3</i>What we'll post</h2>
-  <table class="types">
-    <tr><th>Type</th><th>Examples</th><th>Mostly on</th></tr>
-    <tr><td><span class="dot" style="background:var(--blue)"></span>Videos</td><td>Quick home tips, common questions answered, warning signs to watch for</td><td>TikTok and Instagram Reels</td></tr>
-    <tr><td><span class="dot" style="background:var(--teal)"></span>Picture slides</td><td>Checklists, myth vs. fact, seasonal reminders</td><td>Instagram</td></tr>
-    <tr><td><span class="dot" style="background:var(--violet)"></span>Funny</td><td>Homeowner memes, trending sounds, relatable stuff</td><td>TikTok</td></tr>
-  </table>
-  <p style="font-size:9.5pt;color:var(--slate);margin-top:8px">All of it is made by Armada. No filming or photos needed from you.</p>
+  <h2>What we'll post</h2>
+  <div class="types">
+    <div class="type"><b>Videos</b><p>Quick tips, common questions, warning signs</p></div>
+    <div class="type"><b>Picture slides</b><p>Checklists, myth vs. fact</p></div>
+    <div class="type"><b>Funny</b><p>Homeowner memes, trending sounds</p></div>
+  </div>
+  <div class="made">All made by Armada. Nothing to film on your end.</div>
 
-  <h2><i>4</i>The first month</h2>
-  <table class="dates">
-    <tr><td>Mon, Dec 28</td><td><b>Armada Daily starts.</b> <span>We go from 3 posts a week to 2&#8209;3 a day.</span></td></tr>
-    <tr><td>Week of Jan 4</td><td><b>Try a bit of everything.</b> <span>Videos, slides and funny posts, to see what people like most.</span></td></tr>
-    <tr><td>Jan 11 to 24</td><td><b>Lean into what works.</b> <span>Whatever gets the most views, we make more of.</span></td></tr>
-    <tr><td>End of January</td><td><b>Check in.</b> <span>I'll show you how it's going and we'll change anything you want.</span></td></tr>
+  <h2>Pricing</h2>
+  <table>
+    <tr><td>Armada Daily<span>Starts Dec 28</span></td><td>2&#8209;3 posts a day on TikTok and Instagram</td><td>$499<small> /mo</small></td></tr>
+    <tr><td>Armada Growth<span>Whenever you want ads</span></td><td>Everything in Daily, plus we run your Meta ads</td><td>$599<small> /mo</small></td></tr>
   </table>
+  <div class="note">On Growth, you pick the ad budget. Meta bills your card directly and it's capped so it never goes over.</div>
 
-  <div class="foot"><span>TideMerge · Social plan for Western Home Protection</span><span>2</span></div>
+  <div class="sign">
+    <p>I'll be working on it while I'm in Tahoe, and it'll be live, posting every day, on the 28th. If you want anything changed, just let me know.</p>
+    <b>Grant Cardinell<span>TideMerge</span></b>
+  </div>
 </section>
-
-<!-- PAGE 3 -->
-<section class="page">
-  <div class="top"><div class="logo">tide<span>merge</span></div><div class="r">Plans and pricing</div></div>
-
-  <h2 style="margin-top:.3in"><i>5</i>Plans and pricing</h2>
-  <p class="from">You're on Armada Social now (3 posts a week). Here are the two upgrades.</p>
-  <table class="price">
-    <tr><th>Plan</th><th>What's included</th><th style="text-align:right">Per month</th></tr>
-    <tr><td>Armada Daily<span>Starts Dec 28</span></td><td>2&#8209;3 posts a day on TikTok and Instagram, all made by Armada, plus a monthly check&#8209;in</td><td>$499</td></tr>
-    <tr><td>Armada Growth<span>Whenever you're ready for ads</span></td><td>Everything in Armada Daily, plus we set up and run your Meta ads</td><td>$599</td></tr>
-  </table>
-  <div class="note"><b>About the ad budget:</b> you pick whatever amount feels right. Meta bills your card for it directly, and it's capped so it never goes over.</div>
-
-  <h2><i>6</i>Who does what</h2>
-  <div class="who">
-    <div>
-      <h4>Us</h4>
-      <ul>
-        <li>Planning and making every post</li>
-        <li>Captions</li>
-        <li>Posting 2&#8209;3 times a day on both apps</li>
-        <li>Setting up and running the ads on Growth</li>
-        <li>Everything else</li>
-      </ul>
-    </div>
-    <div>
-      <h4>You</h4>
-      <ul>
-        <li>Tell us if you want anything done differently</li>
-        <li>On Growth: pick your ad budget</li>
-        <li>On Growth: connect a Meta ad account</li>
-      </ul>
-    </div>
-  </div>
-
-  <p class="ads"><b>Moving to Growth later:</b> whenever you want ads, we connect a Meta ad account, you pick a budget, and we launch. That's it.</p>
-
-  <div class="close">
-    <p>Totally open to talking through any of this if you want to adjust anything. I'll be working on it while I'm in Tahoe, and it'll be live, posting every day, on the 28th.</p>
-    <div class="sig">Grant Cardinell<span>Co-founder, TideMerge</span></div>
-  </div>
-
-  <div class="foot"><span>TideMerge · Social plan for Western Home Protection</span><span>3</span></div>
-</section>
-
 </body>
 </html>
