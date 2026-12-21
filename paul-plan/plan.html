@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Western Home Protection — Social Media Plan</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  @page { size: Letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --ink: #0a0a0a; --ink2: #1c1c1e; --cream: #f5f1ea; --blue: #2b7fff; --green: #22c55e;
+    --muted: #6b6760; --line: #e4ddd1;
+  }
+  body { font-family: 'Syne', sans-serif; color: var(--ink); background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 8.5in; height: 11in; position: relative; overflow: hidden; page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; }
+
+  /* ---------- PAGE 1 ---------- */
+  .p1 { background: var(--ink); color: var(--cream); padding: 0.7in 0.75in; }
+  .glow { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55; }
+  .g1 { width: 4.2in; height: 4.2in; background: var(--blue); top: -1.4in; right: -1.2in; }
+  .g2 { width: 3in; height: 3in; background: var(--green); bottom: 2.6in; left: -1.6in; opacity: .25; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; position: relative; font-size: 10.5pt; letter-spacing: .14em; text-transform: uppercase; color: #bdb6aa; }
+  .brand { font-weight: 800; color: var(--cream); letter-spacing: .18em; }
+  .brand b { color: var(--blue); }
+  .hero { position: relative; margin-top: 0.6in; }
+  .eyebrow { display: inline-block; font-size: 9.5pt; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--ink); background: var(--green); padding: 6px 12px; border-radius: 99px; }
+  h1 { font-size: 42pt; line-height: .98; font-weight: 800; margin-top: 22px; letter-spacing: -.01em; }
+  h1 .serif { color: var(--blue); font-size: 50pt; }
+  .sub { font-size: 13pt; line-height: 1.5; color: #d6cfc3; margin-top: 18px; max-width: 5.6in; }
+  .sub strong { color: var(--cream); }
+
+  .stats { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 0.4in; }
+  .stat { background: rgba(245,241,234,.06); border: 1px solid rgba(245,241,234,.14); border-radius: 16px; padding: 16px 14px; }
+  .stat .k { font-size: 8.5pt; letter-spacing: .14em; text-transform: uppercase; color: #a8a196; }
+  .stat .v { font-size: 17pt; white-space: nowrap; font-weight: 800; margin-top: 6px; line-height: 1; }
+  .stat .v small { font-size: 9.5pt; font-weight: 600; color: #bdb6aa; }
+  .stat .d { font-size: 9pt; color: #bdb6aa; margin-top: 6px; line-height: 1.35; }
+  .stat.hl { background: var(--blue); border-color: var(--blue); }
+  .stat.hl .k, .stat.hl .d, .stat.hl .v small { color: #e3eeff; }
+
+  .sec-dark { position: relative; margin-top: 0.4in; }
+  .label { font-size: 9pt; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--green); }
+  .armada { display: grid; grid-template-columns: 1.1fr 1fr; gap: 26px; margin-top: 10px; align-items: start; }
+  .armada h2 { font-size: 18pt; font-weight: 800; line-height: 1.1; }
+  .armada h2 .serif { color: var(--blue); font-size: 22pt; }
+  .armada p { font-size: 11pt; line-height: 1.55; color: #d6cfc3; margin-top: 10px; }
+  .flow { list-style: none; }
+  .flow li { display: flex; gap: 12px; align-items: flex-start; padding: 8px 0; border-bottom: 1px solid rgba(245,241,234,.12); font-size: 10.5pt; line-height: 1.4; color: #e6dfd3; }
+  .flow li:last-child { border-bottom: 0; }
+  .flow .n { flex: 0 0 26px; height: 26px; border-radius: 50%; background: rgba(43,127,255,.18); color: var(--blue); font-weight: 800; font-size: 10pt; display: grid; place-items: center; }
+  .flow b { color: var(--cream); }
+
+  .foot { position: absolute; left: .75in; right: .75in; bottom: .5in; display: flex; justify-content: space-between; font-size: 9pt; color: #8a8378; letter-spacing: .08em; }
+
+  /* ---------- PAGE 2 ---------- */
+  .p2 { background: var(--cream); padding: 0.5in 0.75in; }
+  .p2 .topbar { color: var(--muted); }
+  .p2 .brand { color: var(--ink); }
+  h3 { font-size: 19pt; font-weight: 800; line-height: 1.05; margin-top: 8px; }
+  h3 .serif { color: var(--blue); font-size: 23pt; }
+  .p2 .label { color: var(--blue); }
+  .block { margin-top: 0.24in; }
+
+  .tiers { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+  .tier { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 16px 18px 14px; position: relative; }
+  .tier.dark { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+  .tag { display: inline-block; font-size: 8pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 5px 10px; border-radius: 99px; background: var(--green); color: var(--ink); }
+  .tier.dark .tag { background: var(--blue); color: #fff; }
+  .tier h4 { font-size: 12.5pt; font-weight: 800; margin-top: 10px; }
+  .price { font-size: 26pt; font-weight: 800; margin-top: 6px; line-height: 1; }
+  .price span { font-size: 12pt; font-weight: 600; color: var(--muted); }
+  .tier.dark .price span { color: #a8a196; }
+  .when { font-size: 9.5pt; color: var(--muted); margin-top: 6px; }
+  .tier.dark .when { color: #a8a196; }
+  .tier ul { list-style: none; margin-top: 10px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .tier.dark ul { border-color: rgba(245,241,234,.15); }
+  .tier li { font-size: 9.5pt; line-height: 1.35; padding: 3px 0 3px 18px; position: relative; }
+  .tier li::before { content: ""; position: absolute; left: 2px; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+  .tier.dark li::before { background: var(--blue); }
+  .note { font-size: 9pt; line-height: 1.45; margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: rgba(43,127,255,.14); color: #dfe9ff; }
+
+  .split { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; margin-top: 14px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 14px 18px; }
+  .card h5 { font-size: 9pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .checks { list-style: none; margin-top: 8px; columns: 2; column-gap: 18px; }
+  .checks.one { columns: 1; }
+  .checks li { font-size: 9.5pt; line-height: 1.3; padding: 3px 0 3px 20px; position: relative; break-inside: avoid; }
+  .checks li::before { content: "✓"; position: absolute; left: 0; top: 2px; font-weight: 800; color: var(--green); }
+  .card.you .checks li::before { content: "→"; color: var(--blue); }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px; }
+  .step { border-top: 3px solid var(--ink); padding-top: 10px; }
+  .step .s { font-size: 9pt; font-weight: 700; letter-spacing: .14em; color: var(--blue); }
+  .step b { display: block; font-size: 10.5pt; margin-top: 4px; }
+  .step p { font-size: 9.5pt; line-height: 1.4; color: var(--muted); margin-top: 4px; }
+
+  .cta { margin-top: 0.26in; background: var(--ink); color: var(--cream); border-radius: 22px; padding: 18px 22px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+  .cta .big { font-size: 14pt; font-weight: 800; line-height: 1.15; }
+  .cta .big .serif { color: var(--green); font-size: 17pt; }
+  .cta p { font-size: 10pt; color: #bdb6aa; margin-top: 6px; line-height: 1.45; }
+  .cta .date { text-align: center; background: var(--blue); border-radius: 16px; padding: 12px 18px; flex: 0 0 auto; }
+  .cta .date .m { font-size: 9pt; letter-spacing: .16em; text-transform: uppercase; color: #e3eeff; }
+  .cta .date .d { font-size: 24pt; font-weight: 800; line-height: 1; }
+  .p2 .foot { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<section class="page p1">
+  <div class="glow g1"></div><div class="glow g2"></div>
+
+  <div class="topbar">
+    <div class="brand">TIDE<b>MERGE</b></div>
+    <div>Social Media Plan · Dec 2026</div>
+  </div>
+
+  <div class="hero">
+    <span class="eyebrow">Prepared for Paul · Western Home Protection</span>
+    <h1>Showing up<br><span class="serif">every day,</span><br>on autopilot.</h1>
+    <p class="sub">Starting <strong>Monday, December 28</strong>, we post <strong>2–3 times a day</strong> on <strong>TikTok and Instagram</strong> through Armada. You run the business, and we keep your feeds full.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat hl"><div class="k">Kickoff</div><div class="v">Dec 28</div><div class="d">First posts go live</div></div>
+    <div class="stat"><div class="k">Posting</div><div class="v">2–3<small>/day</small></div><div class="d">Every day, on both platforms</div></div>
+    <div class="stat"><div class="k">Volume</div><div class="v">60–90<small>/mo</small></div><div class="d">Posts a month on each platform</div></div>
+    <div class="stat"><div class="k">Platforms</div><div class="v" style="font-size:13pt;line-height:1.15;white-space:normal">TikTok<br>+ Insta</div><div class="d">Meta ads when you're ready</div></div>
+  </div>
+
+  <div class="sec-dark">
+    <div class="label">Powered by Armada</div>
+    <div class="armada">
+      <div>
+        <h2>Our software runs <span class="serif">the whole engine.</span></h2>
+        <p>Armada is the software we use to run your social media. It keeps the content calendar full, puts 2–3 posts out every day without fail, and shows us what's landing so we can do more of it.</p>
+      </div>
+      <ul class="flow">
+        <li><span class="n">1</span><span><b>Plan.</b> We map out a steady mix of content for your business.</span></li>
+        <li><span class="n">2</span><span><b>Create.</b> We make the posts, write the captions, and get each one ready to go.</span></li>
+        <li><span class="n">3</span><span><b>Post.</b> Armada publishes 2–3 times a day on TikTok and Instagram.</span></li>
+        <li><span class="n">4</span><span><b>Improve.</b> We see what's working and lean into it.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="foot"><span>TideMerge × Western Home Protection</span><span>01 / 02</span></div>
+</section>
+
+<!-- ================= PAGE 2 ================= -->
+<section class="page p2">
+  <div class="topbar">
+    <div class="brand">TIDE<b>MERGE</b></div>
+    <div>Pricing &amp; next steps</div>
+  </div>
+
+  <div class="block" style="margin-top:.22in">
+    <div class="label">Pricing</div>
+    <h3>Two phases. <span class="serif">You choose when to grow.</span></h3>
+    <div class="tiers">
+      <div class="tier">
+        <span class="tag">Phase 1 · Starts Dec 28</span>
+        <h4>Daily Content</h4>
+        <div class="price">$499<span> / month</span></div>
+        <div class="when">Your always-on social presence</div>
+        <ul>
+          <li>2–3 posts a day on TikTok and Instagram</li>
+          <li>Content planning and creation</li>
+          <li>Captions, scheduling, and posting through Armada</li>
+          <li>We handle all of it, start to finish</li>
+        </ul>
+      </div>
+      <div class="tier dark">
+        <span class="tag">Phase 2 · When you're ready</span>
+        <h4>Daily Content + Meta Ads</h4>
+        <div class="price">$599<span> / month</span></div>
+        <div class="when">Everything in Phase 1, plus paid reach</div>
+        <ul>
+          <li>Everything in Phase 1</li>
+          <li>Meta ad campaigns set up and managed for you</li>
+          <li>You pick whatever ad budget feels right</li>
+        </ul>
+        <div class="note"><b>Ad spend is separate and capped.</b> Meta bills your card directly for the ad budget you choose, and it's capped so it never goes over.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="split">
+      <div class="card">
+        <h5>We handle</h5>
+        <ul class="checks">
+          <li>Content planning</li>
+          <li>Creating every post</li>
+          <li>Captions</li>
+          <li>Posting 2–3×/day</li>
+          <li>TikTok + Instagram</li>
+          <li>Meta ads (Phase 2)</li>
+          <li>All the rest</li>
+        </ul>
+      </div>
+      <div class="card you">
+        <h5>You do</h5>
+        <ul class="checks one">
+          <li>Give us the green light</li>
+          <li>Connect a Meta ad account when you want ads</li>
+          <li>Pick your ad budget</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="block">
+    <div class="label">Turning on ads</div>
+    <div class="steps">
+      <div class="step"><div class="s">STEP 01</div><b>Connect Meta</b><p>We link a Meta ad account to Armada.</p></div>
+      <div class="step"><div class="s">STEP 02</div><b>Set your budget</b><p>You choose the amount, and it's capped so it never goes over.</p></div>
+      <div class="step"><div class="s">STEP 03</div><b>We're off</b><p>We launch and manage the campaigns.</p></div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div>
+      <div class="big">Ready when you are. <span class="serif">Let's get rolling.</span></div>
+      <p>Totally open to talking through any of it if you want to adjust anything.<br>Just reply and we'll lock in the 28th.</p>
+    </div>
+    <div class="date"><div class="m">Dec</div><div class="d">28</div><div class="m">Kickoff</div></div>
+  </div>
+
+  <div class="foot"><span>Grant Cardinell · TideMerge · tidemerge.com</span><span>02 / 02</span></div>
+</section>
+
+</body>
+</html>
