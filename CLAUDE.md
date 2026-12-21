@@ -34,3 +34,4 @@
 
 ## Clients
 - **Paul, Western Home Protection** (paul@westernhomeprotection.com) is a current client on 3 posts a week. The Dec 2026 plan upgrades him to 2-3 posts a day on TikTok and Instagram for $499/mo, or $599/mo with Meta ads. Grant sends his email from a different account, not the Ole Miss Gmail, so don't draft it there.
+- Paul's goals: Instagram is for credibility, so get lots of posts up. TikTok is for going viral, with as many views, likes and comments as possible, because Paul does TikTok lives.
