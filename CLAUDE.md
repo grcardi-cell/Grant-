@@ -31,3 +31,6 @@
 
 ## Standing requests
 - "AI proof" means it shouldn't look or sound AI-made. "10x" means make it 10 times better.
+
+## Clients
+- **Paul, Western Home Protection** (paul@westernhomeprotection.com) is a current client on 3 posts a week. The Dec 2026 plan upgrades him to 2-3 posts a day on TikTok and Instagram for $499/mo, or $599/mo with Meta ads. Grant sends his email from a different account, not the Ole Miss Gmail, so don't draft it there.
