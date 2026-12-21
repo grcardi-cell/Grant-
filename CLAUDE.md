@@ -33,5 +33,5 @@
 - "AI proof" means it shouldn't look or sound AI-made. "10x" means make it 10 times better.
 
 ## Clients
-- **Paul, Western Home Protection** (paul@westernhomeprotection.com) is a current client on 3 posts a week. The Dec 2026 plan upgrades him to 2-3 posts a day on TikTok and Instagram for $499/mo, or $599/mo with Meta ads. Grant sends his email from a different account, not the Ole Miss Gmail, so don't draft it there.
+- **Paul, Western Home Protection** (paul@westernhomeprotection.com) is a current client on Armada Social (3 posts a week). The Dec 2026 plan upgrades him to Armada Daily (2-3 posts a day on TikTok and Instagram, $499/mo). Armada Growth adds Meta ads ($599/mo). Paul doesn't approve posts. He just tells us if he wants something different, so never say he approves them. Grant sends his email from a different account, not the Ole Miss Gmail, so don't draft it there.
 - Paul's goals: Instagram is for credibility, so get lots of posts up. TikTok is for going viral, with as many views, likes and comments as possible, because Paul does TikTok lives.
