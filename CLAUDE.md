@@ -20,3 +20,14 @@
 
 ### Approved example
 > Chip! Grant here. sorry for the radio silence, finals and school took over lol. been seeing your posts, business is moving. i wanna show you Armada, it's our software and i'd use it to run your social media marketing so you can focus on the business. you free for a quick call this week?
+
+## TideMerge brand (from tidemerge.com)
+- Fonts: Schibsted Grotesk (headings, 600-700) and Figtree (body). Don't use Syne or fancy italic serifs. Grant says they look AI.
+- Colors: navy text #152b49, dark navy #0f2a52, slate #5e6e84, blue #2468d8 (buttons and links), light blue backgrounds #e6effc and #f3f7fc, teal #0ea5a0, violet #7c5cff, green #0e6b4d on #e9f7f0.
+- Logo: lowercase "tide" in navy, "merge" in blue. The look is clean and white with navy gradient sections.
+- Voice: plain and straight. No hype and no em dashes.
+- Armada facts: posts are built from the client's real work, and every post waits for the client's approval before it goes out. Clients get a monthly report in plain English. Site prices are Social $199, Daily $349 and Growth $649, but Grant sets custom prices per client.
+- Founders: Shae and Grant, San Diego.
+
+## Standing requests
+- "AI proof" means it shouldn't look or sound AI-made. "10x" means make it 10 times better.
