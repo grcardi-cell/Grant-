@@ -114,13 +114,21 @@
   .step .s { width:22px; height:22px; border-radius:6px; background:var(--pale); color:var(--blue); font-weight:700; font-size:9.5pt; display:grid; place-items:center; }
   .step b { display:block; font-family:'Schibsted Grotesk',sans-serif; font-size:10.5pt; margin-top:8px; }
   .step p { font-size:9pt; line-height:1.4; color:var(--slate); margin-top:3px; }
-  .cta { margin-top:.28in; background:linear-gradient(120deg,var(--navy-deep),#1d3f7a); color:#fff; border-radius:16px; padding:20px 22px; display:flex; justify-content:space-between; align-items:center; gap:18px; }
+  .cta { margin-top:.45in; background:linear-gradient(120deg,var(--navy-deep),#1d3f7a); color:#fff; border-radius:16px; padding:20px 22px; display:flex; justify-content:space-between; align-items:center; gap:18px; }
   .cta h4 { font-size:15pt; font-weight:700; }
   .cta p { font-size:10pt; color:#c7d5ec; margin-top:5px; line-height:1.5; }
   .cta .who { font-size:9.5pt; color:#fff; margin-top:10px; font-weight:600; }
   .cta .who span { color:#a3b5d3; font-weight:400; }
   .btn { flex:0 0 auto; background:var(--blue); color:#fff; font-weight:600; font-size:10pt; padding:12px 16px; border-radius:9px; text-align:center; line-height:1.3; }
   .btn small { display:block; font-weight:500; font-size:8.5pt; color:#dbe7ff; }
+  .ideas.big .idea { padding:20px 18px; }
+  .ideas.big .idea b { font-size:14pt; }
+  .ideas.big .idea p { font-size:10pt; margin-top:6px; }
+  .ideas.big ul { list-style:none; margin-top:12px; border-top:1px solid var(--line); padding-top:10px; }
+  .ideas.big li { font-size:10pt; line-height:1.35; padding:5px 0 5px 18px; position:relative; color:var(--ink2); }
+  .ideas.big li::before { content:""; position:absolute; left:2px; top:11px; width:7px; height:7px; border-radius:2px; background:var(--blue); }
+  .ideas.big .r li::before { background:var(--teal); } .ideas.big .f li::before { background:var(--violet); }
+  .tl.big .t b { font-size:12pt; } .tl.big .t p { font-size:10pt; }
 </style>
 </head>
 <body>
@@ -130,11 +138,11 @@
   <div class="hero">
     <div class="nav"><div class="logo">tide<span>merge</span></div><div class="meta">Social media plan · December 2026</div></div>
     <div class="pill"><i></i>Prepared for Paul · Western Home Protection</div>
-    <h1>From 3 posts a week<br><span>to 2-3 posts a day.</span></h1>
-    <p class="sub">Right now we post 3 times a week for you. Starting Monday, December 28, that goes up to 2-3 times a day on TikTok and Instagram. Same as now, Armada makes everything and you approve it.</p>
+    <h1>From 3 posts a week<br><span>to 2‑3 posts a day.</span></h1>
+    <p class="sub">Right now we post 3 times a week for you. Starting Monday, December 28, that goes up to 2‑3 times a day on TikTok and Instagram. Same as now, Armada makes everything and you approve it.</p>
     <div class="stats">
       <div class="stat on"><div class="k">Start date</div><div class="v">Dec 28</div><div class="d">Daily posting starts</div></div>
-      <div class="stat"><div class="k">How often</div><div class="v">2-3<small> a day</small></div><div class="d">Up from 3 a week</div></div>
+      <div class="stat"><div class="k">How often</div><div class="v">2‑3<small> a day</small></div><div class="d">Up from 3 a week</div></div>
       <div class="stat"><div class="k">Each month</div><div class="v">60-90<small> posts</small></div><div class="d">Up from about 12</div></div>
       <div class="stat"><div class="k">Where</div><div class="v" style="font-size:14pt;line-height:1.2;white-space:normal">TikTok and Instagram</div><div class="d">Meta ads when you want them</div></div>
     </div>
@@ -143,12 +151,12 @@
   <div class="band">
     <div class="kicker">How Armada works</div>
     <h2>Same setup, a lot more posts.<br>Still no filming on your end.</h2>
-    <p class="intro">Armada already makes your posts. Now it makes 2-3 a day: videos, picture slides and funny posts. You still never have to film anything or send us photos.</p>
+    <p class="intro">Armada already makes your posts. Now it makes 2‑3 a day: videos, picture slides and funny posts. You still never have to film anything or send us photos.</p>
     <div class="flow">
       <div class="fstep"><div class="n">1</div><b>We plan</b><p>We map out the week ahead of time.</p></div>
       <div class="fstep"><div class="n">2</div><b>Armada makes them</b><p>Videos, picture slides and funny posts, with captions.</p></div>
       <div class="fstep ok"><div class="n">3</div><b>You approve</b><p>You see every post first.</p></div>
-      <div class="fstep"><div class="n">4</div><b>We post</b><p>2-3 a day, and once a month we show you how it went.</p></div>
+      <div class="fstep"><div class="n">4</div><b>We post</b><p>2‑3 a day, and once a month we show you how it went.</p></div>
     </div>
     <div class="promise"><span>✓</span><span><b>Nothing goes out without your OK.</b></span></div>
     <div class="foot"><span>tidemerge.com</span><span>1 of 3</span></div>
@@ -157,40 +165,53 @@
 
 <!-- PAGE 2 -->
 <section class="page pad">
-  <div class="nav"><div class="logo">tide<span>merge</span></div><div class="meta">What it looks like</div></div>
+  <div class="nav"><div class="logo">tide<span>merge</span></div><div class="meta">What we post</div></div>
 
   <div class="sec" style="margin-top:.3in">
-    <div class="kicker">Sample week</div>
-    <h3>What a week could look like</h3>
-    <p class="lede">Just a starting point. Once we see what people like, we change it up.</p>
-    <div class="week">
-      <div class="day"><div class="dn">Mon</div><div class="dd">3 posts</div><span class="chip">Quick home tip</span><span class="chip r">5 signs something's wrong</span><span class="chip f">Trending sound</span></div>
-      <div class="day"><div class="dn">Tue</div><div class="dd">2 posts</div><span class="chip">Common question answered</span><span class="chip f">Homeowner meme</span></div>
-      <div class="day"><div class="dn">Wed</div><div class="dd">3 posts</div><span class="chip r">Myth vs. fact</span><span class="chip">How it works</span><span class="chip f">Relatable moment</span></div>
-      <div class="day"><div class="dn">Thu</div><div class="dd">2 posts</div><span class="chip">Warning signs</span><span class="chip r">Home checklist</span></div>
-      <div class="day"><div class="dn">Fri</div><div class="dd">3 posts</div><span class="chip r">Questions to ask</span><span class="chip">Quick home tip</span><span class="chip f">Weekend meme</span></div>
-      <div class="day"><div class="dn">Sat</div><div class="dd">2 posts</div><span class="chip f">Trending sound</span><span class="chip r">Seasonal checklist</span></div>
-      <div class="day"><div class="dn">Sun</div><div class="dd">2 posts</div><span class="chip">Seasonal reminder</span><span class="chip r">Top tips this week</span></div>
-    </div>
-    <div class="legend"><span>Video</span><span class="r">Picture slides</span><span class="f">Funny</span></div>
-  </div>
-
-  <div class="sec">
     <div class="kicker">What we post</div>
-    <div class="ideas">
-      <div class="idea"><b>Videos</b><p>Short clips made by Armada. Quick tips, answers to common questions and warning signs to watch for.</p></div>
-      <div class="idea r"><b>Picture slides</b><p>Swipe-through posts like checklists and myth vs. fact. People save these and come back to them.</p></div>
-      <div class="idea f"><b>Funny</b><p>Memes and trending sounds about being a homeowner. These get shared, so new people see you.</p></div>
+    <h3>Three kinds of posts, all made by Armada</h3>
+    <p class="lede">We mix them through the week and post more of whatever gets the most views.</p>
+    <div class="ideas big">
+      <div class="idea"><b>Videos</b><p>Short clips made by Armada.</p><ul><li>Quick home tips</li><li>Common questions answered</li><li>Warning signs to watch for</li></ul></div>
+      <div class="idea r"><b>Picture slides</b><p>Swipe-through posts people save.</p><ul><li>Checklists</li><li>Myth vs. fact</li><li>Seasonal reminders</li></ul></div>
+      <div class="idea f"><b>Funny</b><p>Posts that get shared.</p><ul><li>Homeowner memes</li><li>Trending sounds</li><li>Relatable moments</li></ul></div>
     </div>
   </div>
 
   <div class="sec">
     <div class="kicker">The first 30 days</div>
-    <div class="tl">
-      <div class="t"><div class="w">Dec 28</div><b>Daily posting starts</b><p>We go from 3 a week to 2-3 a day.</p></div>
-      <div class="t"><div class="w">Week 1</div><b>Try a bit of everything</b><p>Videos, slides and funny posts, to see what people like.</p></div>
-      <div class="t"><div class="w">Weeks 2-3</div><b>Do more of what works</b><p>Whatever gets the most views, we post more of.</p></div>
+    <div class="tl big">
+      <div class="t"><div class="w">Dec 28</div><b>Daily posting starts</b><p>We go from 3 a week to 2‑3 a day.</p></div>
+      <div class="t"><div class="w">Week 1</div><b>Try a bit of everything</b><p>Videos, slides and funny posts, to see what people like best.</p></div>
+      <div class="t"><div class="w">Weeks 2‑3</div><b>Do more of what works</b><p>Whatever gets the most views, we post more of.</p></div>
       <div class="t"><div class="w">Week 4</div><b>Check in</b><p>We show you how it went and change anything you want.</p></div>
+    </div>
+  </div>
+
+  <div class="sec" >
+    <div class="kicker">Who does what</div>
+    <div class="split">
+      <div class="card">
+        <h5>We handle</h5>
+        <ul class="checks">
+          <li>Planning the posts</li>
+          <li>Making every post</li>
+          <li>Captions</li>
+          <li>Posting 2‑3 a day</li>
+          <li>TikTok and Instagram</li>
+          <li>Monthly check-in</li>
+          <li>Meta ads, if added</li>
+          <li>All the rest</li>
+        </ul>
+      </div>
+      <div class="card you">
+        <h5>You</h5>
+        <ul class="checks one">
+          <li>Approve the posts</li>
+          <li>Connect a Meta ad account when you want ads</li>
+          <li>Pick your ad budget</li>
+        </ul>
+      </div>
     </div>
   </div>
 
@@ -210,7 +231,7 @@
         <h4>Daily posting</h4>
         <div class="price">$499<span> / month</span></div>
         <ul>
-          <li>2-3 posts a day on TikTok and Instagram</li>
+          <li>2‑3 posts a day on TikTok and Instagram</li>
           <li>Videos, picture slides and funny posts made by Armada</li>
           <li>Scheduled and posted through Armada</li>
           <li>Monthly check-in on how it went</li>
@@ -230,33 +251,7 @@
     </div>
   </div>
 
-  <div class="sec" style="margin-top:.24in">
-    <div class="split">
-      <div class="card">
-        <h5>We handle</h5>
-        <ul class="checks">
-          <li>Planning the posts</li>
-          <li>Making every post</li>
-          <li>Captions</li>
-          <li>Posting 2-3 a day</li>
-          <li>TikTok and Instagram</li>
-          <li>Monthly check-in</li>
-          <li>Meta ads, if added</li>
-          <li>All the rest</li>
-        </ul>
-      </div>
-      <div class="card you">
-        <h5>You</h5>
-        <ul class="checks one">
-          <li>Approve the posts</li>
-          <li>Connect a Meta ad account when you want ads</li>
-          <li>Pick your ad budget</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-
-  <div class="sec" style="margin-top:.24in">
+  <div class="sec">
     <div class="kicker">Turning on ads</div>
     <div class="steps">
       <div class="step"><div class="s">1</div><b>Connect Meta</b><p>We connect a Meta ad account.</p></div>
