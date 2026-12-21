@@ -26,7 +26,7 @@
 - Colors: navy text #152b49, dark navy #0f2a52, slate #5e6e84, blue #2468d8 (buttons and links), light blue backgrounds #e6effc and #f3f7fc, teal #0ea5a0, violet #7c5cff, green #0e6b4d on #e9f7f0.
 - Logo: lowercase "tide" in navy, "merge" in blue. The look is clean and white with navy gradient sections.
 - Voice: plain and straight. No hype and no em dashes.
-- Armada facts: posts are built from the client's real work, and every post waits for the client's approval before it goes out. Clients get a monthly report in plain English. Site prices are Social $199, Daily $349 and Growth $649, but Grant sets custom prices per client.
+- Armada facts: Armada makes all the content (videos, picture slides, funny posts). There's no real footage and the client doesn't film anything. No meet-the-team posts. The site says posts come from the client's real work, but for Grant's clients they don't. Each post waits for the client's approval before it goes out. Clients get a monthly report in plain English. Site prices are Social $199, Daily $349 and Growth $649, but Grant sets custom prices per client.
 - Founders: Shae and Grant, San Diego.
 
 ## Standing requests
